@@ -32,3 +32,6 @@ playground.xcworkspace
 *.mobileprovision
 *.p12
 *.cer
+
+# local scratch handoff (not for the repo)
+HANDOFF.local.md
