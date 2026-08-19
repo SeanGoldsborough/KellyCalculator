@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<model type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="23788" systemVersion="24F74" minimumToolsVersion="Automatic" sourceLanguage="Swift" usedWithSwiftData="NO" userDefinedModelVersionIdentifier="">
+    <entity name="BetEntity" representedClassName="BetEntity" syncable="YES" codeGenerationType="class">
+        <attribute name="decimalOdds" optional="NO" attributeType="Double" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="estimatedWinProbability" optional="NO" attributeType="Double" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="event" optional="NO" attributeType="String"/>
+        <attribute name="id" optional="NO" attributeType="UUID" usesScalarValueType="NO"/>
+        <attribute name="placedAt" optional="NO" attributeType="Date" usesScalarValueType="NO"/>
+        <attribute name="result" optional="NO" attributeType="String"/>
+        <attribute name="selection" optional="NO" attributeType="String"/>
+        <attribute name="settledAt" optional="YES" attributeType="Date" usesScalarValueType="NO"/>
+        <attribute name="stake" optional="NO" attributeType="Double" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <uniquenessConstraints>
+            <uniquenessConstraint>
+                <constraint value="id"/>
+            </uniquenessConstraint>
+        </uniquenessConstraints>
+        <fetchIndex name="byPlacedAt">
+            <fetchIndexElement property="placedAt" type="Binary" order="descending"/>
+        </fetchIndex>
+        <fetchIndex name="byResult">
+            <fetchIndexElement property="result" type="Binary" order="ascending"/>
+        </fetchIndex>
+    </entity>
+</model>
